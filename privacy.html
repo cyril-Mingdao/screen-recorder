@@ -1,0 +1,67 @@
+<!doctype html>
+<!--
+  【著作權聲明】
+  螢幕錄影 隱私權政策
+  Copyright © 2026 詹宗龍（臺中明道中學）. All rights reserved.
+  未經著作權人書面授權，不得重製、改作、散布或修改本網頁之全部或一部分。
+-->
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="詹宗龍（臺中明道中學）">
+<meta name="copyright" content="© 2026 詹宗龍（臺中明道中學）。保留一切權利。">
+<title>螢幕錄影 隱私權政策</title>
+<link rel="icon" href="icon128.png">
+<style>
+  :root { --black: #111111; --yellow: #FFD400; --white: #FFFFFF; --gray: #2A2A2A; --light: #F5F5F5; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--light); color: var(--black); line-height: 1.8;
+    font-family: "Microsoft JhengHei UI", "Microsoft JhengHei", "Noto Sans TC", "PingFang TC", sans-serif; }
+  header { background: var(--black); color: var(--white); padding: 28px 16px; }
+  header .in, main { max-width: 860px; margin: 0 auto; }
+  header .in { display: flex; align-items: center; gap: 16px; }
+  header img { width: 56px; height: 56px; border-radius: 12px; }
+  header h1 { margin: 0; font-size: 28px; color: var(--yellow); line-height: 1.3; }
+  header p { margin: 2px 0 0; color: #DDDDDD; font-size: 15px; }
+  main { padding: 24px 16px 48px; }
+  .card { background: var(--white); border-radius: 14px; padding: 20px 26px; margin: 0 0 18px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+  .key { background: var(--yellow); border: 2px solid var(--black); }
+  h2 { margin: 0 0 8px; font-size: 21px; border-left: 8px solid var(--yellow); padding-left: 10px; }
+  .key h2 { border-left-color: var(--black); }
+  ul { margin: 6px 0; padding-left: 1.4em; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #DDDDDD; vertical-align: top; }
+  th { background: var(--black); color: var(--yellow); }
+  code { background: var(--light); padding: 1px 6px; border-radius: 4px; font-family: Consolas, monospace; }
+  .en { color: #444444; font-size: 15px; }
+  footer { text-align: center; color: #666666; font-size: 14px; padding: 0 16px 32px; }
+  a { color: var(--black); font-weight: bold; }
+</style>
+</head>
+<body>
+<header><div class="in"><img src="icon128.png" alt=""><div><h1>螢幕錄影 隱私權政策</h1><p>Chrome 擴充功能｜生效日期：2026 年 12 月 22 日</p></div></div></header>
+<main>
+<section class="card key"><h2>一句話說明</h2><p>錄影、聲音和截圖都只在您的電腦上處理，<b>不會上傳，也不會傳給開發者或任何第三方</b>。本擴充功能沒有帳號、廣告或分析工具。</p></section>
+<section class="card"><h2>會用到的畫面和聲音</h2><ul>
+<li><b>螢幕畫面與電腦聲音</b>：每次錄影或截圖前，都由您在瀏覽器的視窗中選擇要分享的內容，才會開始擷取。</li>
+<li><b>麥克風</b>：經您允許後，錄影視窗開著時會開啟麥克風，用來顯示音量和錄音。沒有錄影時，聲音不會存下來。取消勾選「麥克風」或關閉錄影視窗，就會停止使用。</li>
+<li><b>攝影機</b>：只有在您勾選「攝影機」並允許後才會開啟。開啟後，您的頭像會顯示在操作中的網頁上；畫面只在擴充功能內部傳送，網站無法取得。取消勾選或關閉錄影視窗，就會停止使用。</li></ul></section>
+<section class="card"><h2>會存在您電腦上的資料</h2><ul>
+<li><b>錄影檔</b>：存在擴充功能的本機空間，直到您刪除錄影或移除擴充功能。您另存到桌面或其他資料夾的檔案，由您自行管理。</li>
+<li><b>錄影清單</b>：檔名、時間、長度、大小和畫面尺寸。</li>
+<li><b>設定</b>：錄影範圍、畫質、音量、選用的麥克風和攝影機等。</li>
+<li><b>截圖</b>：存到「下載」資料夾，並複製到剪貼簿。</li></ul></section>
+<section class="card"><h2>使用的權限與原因</h2><table>
+<tr><th>權限</th><th>用途</th></tr>
+<tr><td><code>activeTab</code>、<code>scripting</code></td><td>在您操作的分頁上顯示攝影機頭像和畫筆工具。不讀取網頁內容。</td></tr>
+<tr><td><code>storage</code>、<code>unlimitedStorage</code></td><td>在本機保存設定、錄影清單和錄影檔。</td></tr>
+<tr><td><code>downloads</code></td><td>把影片或截圖存到「下載」資料夾。</td></tr>
+<tr><td>所有網站（選用）</td><td>安裝時不要求。只有您勾選「攝影機」「網頁點擊特效」或「網頁游標光暈」時才會詢問，用來在操作中的網頁顯示頭像和特效。不讀取網頁內容，您可以隨時在 Chrome 的擴充功能設定中取消。</td></tr></table></section>
+<section class="card"><h2>第三方分享</h2><p>我們不會取得您的資料，因此不會出售、轉移或分享，也不會用於廣告或信用評估。</p></section>
+<section class="card"><h2>政策變更與聯絡</h2><p>政策如有變更，會更新本頁和生效日期。如有疑問，請透過 Chrome 線上應用程式商店本項目的「支援」分頁聯絡。</p></section>
+<section class="card en"><h2>English summary</h2><p>Screen capture, microphone, camera and screenshots are processed only on your device. Nothing is uploaded or shared with the developer or any third party. You choose what to capture in the browser's picker each time. While the recorder window is open, the microphone (if allowed) is used to show the input level; audio is saved only while recording. Recordings, their list and your settings stay in the extension's local storage until you delete them or remove the extension. Access to all sites is optional and is used only to show the floating camera bubble and the click and cursor effects; websites cannot access the camera image. No remote code, accounts, ads or analytics.</p></section>
+</main>
+<footer>© 2026 詹宗龍（臺中明道中學）</footer>
+</body>
+</html>
